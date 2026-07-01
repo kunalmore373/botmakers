@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bot-dark: #0a0a0a;
+  --color-bot-card: #161616;
+  --color-bot-red: #ff4d4d;
+  --color-bot-cyan: #00f2ff;
+
+  --font-header: "Orbitron", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+/* Base styles */
+body {
+  background-color: #0a0a0a;
+  color: #ffffff;
+  font-family: "Inter", sans-serif;
+}
+
+/* Glassmorphism utility */
+.glass-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Circuit pattern background simulation */
+.circuit-bg {
+  background-image: radial-gradient(
+    circle at 2px 2px,
+    rgba(255, 255, 255, 0.05) 1px,
+    transparent 0
+  );
+  background-size: 40px 40px;
+}
+
+/* Brackets styling */
+.bracket-node {
+  border-right: 2px solid #444;
+  border-top: 2px solid #444;
+  border-bottom: 2px solid #444;
+}
